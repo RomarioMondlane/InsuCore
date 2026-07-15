@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "InsuraSnap.WebApi\\InsuCore.WebApi.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "InsuraSnap.ExternalSync.Worker\\InsuraSnap.ExternalSync.Worker.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
